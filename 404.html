@@ -4,8 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>404 - Page Not Found | Daryn Ongera</title>
+    <meta name="robots" content="noindex">
+    <meta property="og:title" content="404 - Page Not Found | Daryn Ongera" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ongeradaryn.blog/404.html" />
+    <meta property="og:image" content="https://ongeradaryn.blog/images/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:description" content="The page you requested is not on this site." />
+    <meta property="og:site_name" content="Daryn Ongera" />
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@xngxrxx">
+    <meta name="twitter:creator" content="@xngxrxx">
+    <meta name="twitter:title" content="404 - Page Not Found | Daryn Ongera">
+    <meta name="twitter:description" content="The page you requested is not on this site.">
+    <meta name="twitter:image" content="https://ongeradaryn.blog/images/og.png">
     <link rel="icon" type="image/png" href="images/icon.jpeg">
-    <link rel="stylesheet" href="styles.css?v=10">
+    <script>
+    (function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
+    </script>
+    <link rel="stylesheet" href="styles.css?v=11">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -40,59 +58,29 @@
 
     <main>
         <div class="error-container">
-            <div class="error-content">
-                <div class="terminal-window">
-                    <div class="terminal-header">
-                        <span class="terminal-title">$ whoami</span>
-                    </div>
-                    <div class="terminal-body">
-                        <div class="terminal-line">
-                            <span class="prompt">$</span> ls -la /requested-page
-                        </div>
-                        <div class="terminal-output error-output">
-                            ls: cannot access '/requested-page': No such file or directory
-                        </div>
-                        <div class="terminal-line">
-                            <span class="prompt">$</span> echo "404 - Page Not Found"
-                        </div>
-                        <div class="terminal-output">
-                            404 - Page Not Found
-                        </div>
-                    </div>
+            <p class="error-kicker">404</p>
+            <div class="section-header">
+                <h1>Page not found</h1>
+            </div>
+            <p>
+                The page you requested is not here. It may have been moved, or the address may be wrong.
+            </p>
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <span class="terminal-title">$ ls requested-page</span>
                 </div>
-
-                <div class="error-message">
-                    <h1>Page not found</h1>
-                    <p>
-                        The page you're looking for isn't here. It may have been moved, deleted, or never existed.
-                    </p>
-                    <p>
-                        Use the options below to get back on track.
-                    </p>
-                </div>
-
-                <div class="error-actions">
-                    <div class="action-grid">
-                        <a href="index.html" class="action-card">
-                            <h3>Go Home</h3>
-                            <p>Return to the homepage and start fresh</p>
-                        </a>
-                        <a href="projects.html" class="action-card">
-                            <h3>View Projects</h3>
-                            <p>Check out my latest technical projects</p>
-                        </a>
-                        <a href="blog.html" class="action-card">
-                            <h3>Blog</h3>
-                            <p>Read all technical articles and writings</p>
-                        </a>
+                <div class="terminal-body">
+                    <div class="terminal-output error-output">
+                        ls: cannot access 'requested-page': No such file or directory
                     </div>
-                </div>
-
-                <div class="search-suggestion">
-                    <h3>Still can't find it?</h3>
-                    <p>Use the navigation above, or <a href="contact.html">contact me</a> if you think this is an error.</p>
                 </div>
             </div>
+            <nav class="error-links" aria-label="Helpful links">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Work</a>
+                <a href="blog.html">Writing</a>
+                <a href="contact.html">Contact</a>
+            </nav>
         </div>
     </main>
 
