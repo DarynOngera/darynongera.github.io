@@ -15,7 +15,7 @@ February 2027 · Nairobi
 
 ### Work
 
-Security engineering at Value Chain Factory.
+Security engineering: incident triage, malware analysis and hardening products.
 
 ### Building
 
@@ -44,7 +44,7 @@ _No response_
 
 EXPECTED_BLOCK = """## February 2027 · Nairobi
 
-- **Work:** Security engineering at Value Chain Factory.
+- **Work:** Security engineering: incident triage, malware analysis and hardening products.
 - **Learning:** Reading the Apalis changelog.
 - **Speaking:** Workshop notes.
 """
@@ -55,7 +55,7 @@ Newest entry goes at the top. Each entry starts with a `##` date heading, then n
 
 ## January 2027 · Nairobi
 
-- **Work:** Security engineering at Value Chain Factory.
+- **Work:** Security engineering: incident triage, malware analysis and hardening products.
 """
 
 
