@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /talks/
 
 Sitemap: https://ongeradaryn.blog/sitemap.xml

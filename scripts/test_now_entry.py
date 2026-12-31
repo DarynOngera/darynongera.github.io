@@ -35,7 +35,7 @@ _No response_
 
 ### Speaking
 
-See [talks](/talks/).
+Workshop notes.
 
 ### Other notes
 
@@ -46,7 +46,7 @@ EXPECTED_BLOCK = """## February 2027 · Nairobi
 
 - **Work:** Security engineering at Value Chain Factory.
 - **Learning:** Reading the Apalis changelog.
-- **Speaking:** See [talks](/talks/).
+- **Speaking:** Workshop notes.
 """
 
 EXISTING = """# Now
@@ -69,7 +69,7 @@ class NowEntryParserTest(unittest.TestCase):
     def test_new_block_is_inserted_above_the_previous_entry(self):
         updated = insert_block(EXISTING, EXPECTED_BLOCK)
         self.assertLess(updated.index("## February 2027"), updated.index("## January 2027"))
-        self.assertIn("talks](/talks/).\n\n## January 2027", updated)
+        self.assertIn("Workshop notes.\n\n## January 2027", updated)
         self.assertIn("Newest entry goes at the top.", updated)
         self.assertTrue(updated.startswith("# Now\n"))
 
