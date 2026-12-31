@@ -16,3 +16,7 @@ This project includes a `sitemap.xml` and `robots.txt` file to improve SEO.
 
 - [sitemap.xml](https://ongeradaryn.blog/sitemap.xml)
 - [robots.txt](https://ongeradaryn.blog/robots.txt)
+
+## Analytics
+
+GoatCounter is wired but disabled. To turn it on, create a GoatCounter account, then uncomment the snippet at the bottom of each page and replace `YOURCODE` with your GoatCounter site code.

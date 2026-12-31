@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Current Reads - Daryn Ongera</title>
+    <meta name="description" content="Books and reading notes from Daryn Ongera.">
+    <link rel="canonical" href="https://ongeradaryn.blog/current-reads.html">
     <meta property="og:title" content="Current Reads - Daryn Ongera" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ongeradaryn.blog/current-reads.html" />
@@ -23,17 +25,17 @@
     (function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
     </script>
 
-    <link rel="stylesheet" href="styles.css?v=11">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script src="assets/theme.js"></script>
+        <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css?v=12">
+    <script src="assets/theme.js" defer></script>
 </head>
 <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header>
         <div class="header-content">
             <a href="index.html" class="logo">
-                <img src="images/icon.jpeg" alt="" class="logo-image" width="28" height="28">
+                <img src="images/logo.jpeg" alt="" class="logo-image" width="28" height="28">
                 <span>Daryn Ongera</span>
             </a>
             <div class="header-right">
@@ -41,22 +43,24 @@
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sun-icon active"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="moon-icon"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
                 </button>
-                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
                     <span class="hamburger-line"></span>
                     <span class="hamburger-line"></span>
                     <span class="hamburger-line"></span>
                 </button>
-                <nav class="nav-menu">
+                <nav class="nav-menu" aria-label="Primary">
                     <a href="index.html">Home</a>
                     <a href="projects.html">Projects</a>
                     <a href="blog.html">Blog</a>
+                    <a href="talks/">Talks</a>
+                    <a href="now/">Now</a>
                     <a href="contact.html">Contact</a>
                 </nav>
             </div>
         </div>
     </header>
 
-    <main>
+    <main id="content">
         <section class="content-section">
             <div class="section-header">
                 <h1>Current Reads</h1>
@@ -167,6 +171,8 @@
                 <a href="index.html">Home</a>
                 <a href="projects.html">Projects</a>
                 <a href="blog.html">Blog</a>
+                <a href="talks/">Talks</a>
+                <a href="now/">Now</a>
                 <a href="contact.html">Contact</a>
                 <a href="gallery.html" class="easter-egg">Gallery</a>
             </div>
@@ -206,5 +212,10 @@
             }
         });
     </script>
+    <!--
+    GoatCounter is disabled. Create an account at https://www.goatcounter.com,
+    replace YOURCODE, and uncomment the script.
+    <script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    -->
 </body>
 </html>
