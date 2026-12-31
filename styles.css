@@ -26,8 +26,8 @@
     --shadow-clean: none;
     --success-color: #0f766e;
     --success-bg: #f0fdfa;
-    --content-width: 68rem;
-    --header-height: 4rem;
+    --content-width: 54rem;
+    --header-height: 3.75rem;
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
 }
@@ -113,10 +113,10 @@ h3 {
 }
 
 p {
-    margin-bottom: 1.25rem;
+    margin-bottom: 1rem;
     color: var(--text-secondary);
     font-size: 1rem;
-    line-height: 1.7;
+    line-height: 1.65;
 }
 
 strong {
@@ -134,7 +134,7 @@ header {
 }
 
 .header-content {
-    max-width: var(--content-width);
+    max-width: 68rem;
     margin: 0 auto;
     padding: 0 1.5rem;
     min-height: var(--header-height);
@@ -159,6 +159,8 @@ header {
     font-size: 0.95rem;
     font-weight: 600;
     letter-spacing: -0.02em;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .logo-image {
@@ -212,8 +214,9 @@ header {
     color: var(--text-secondary);
     font-weight: 500;
     font-size: 0.9rem;
-    padding: 0.5rem 0.75rem;
+    padding: 0.5rem 0.65rem;
     border-bottom: 1px solid transparent;
+    white-space: nowrap;
 }
 
 .nav-menu a:hover,
@@ -311,12 +314,12 @@ header {
 main {
     max-width: var(--content-width);
     margin: 0 auto;
-    padding: 3.25rem 1.5rem 4rem;
+    padding: 2.25rem 1.5rem 2.75rem;
     min-height: calc(100vh - 12rem);
 }
 
 .content-section {
-    margin-bottom: 4rem;
+    margin-bottom: 2.5rem;
 }
 
 .content-section:last-child {
@@ -324,7 +327,7 @@ main {
 }
 
 .section-header {
-    margin-bottom: 1.75rem;
+    margin-bottom: 1.15rem;
 }
 
 .section-header h1,
@@ -397,15 +400,17 @@ main {
 /* Profile */
 .profile-section {
     display: grid;
-    grid-template-columns: 180px 1fr;
-    gap: 2rem;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 1.5rem;
     align-items: start;
-    margin-bottom: 2.5rem;
+    justify-content: center;
+    margin: 0 auto 1.75rem;
+    max-width: 46rem;
 }
 
 .profile-image {
-    width: 180px;
-    max-width: 180px;
+    width: 220px;
+    max-width: 220px;
     border-radius: 0.35rem;
 }
 
@@ -429,8 +434,8 @@ main {
 /* Skills */
 .skills-grid {
     display: grid;
-    gap: 1.35rem;
-    margin-bottom: 2.75rem;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
 }
 
 .skill-category h3 {
@@ -496,7 +501,7 @@ main {
 }
 
 .article-item {
-    padding: 1.5rem 0;
+    padding: 1.15rem 0;
     border-bottom: 1px solid var(--border-color);
 }
 
@@ -566,7 +571,7 @@ main {
 }
 
 .project-item {
-    padding: 1.75rem 0;
+    padding: 1.25rem 0;
     border-bottom: 1px solid var(--border-color);
 }
 
@@ -728,6 +733,8 @@ main {
 /* Blog posts */
 .blog-post {
     max-width: 44rem;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .post-meta {
@@ -984,8 +991,8 @@ main {
 footer {
     background: var(--bg-primary);
     border-top: 1px solid var(--border-color);
-    padding: 1.75rem 0 1.5rem;
-    margin-top: 2rem;
+    padding: 1.25rem 0 1.15rem;
+    margin-top: 1.25rem;
 }
 
 .footer-content {
@@ -1575,8 +1582,8 @@ footer {
     }
 
     main {
-        padding-top: 2.25rem;
-        padding-bottom: 3rem;
+        padding-top: 1.6rem;
+        padding-bottom: 2.25rem;
     }
 
     h1,
@@ -1590,12 +1597,31 @@ footer {
 
     .profile-section {
         grid-template-columns: 1fr;
-        gap: 1.25rem;
+        gap: 1rem;
+        max-width: none;
     }
 
     .profile-image {
-        width: 140px;
-        max-width: 140px;
+        width: 168px;
+        max-width: 168px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .profile-image.light-image {
+        display: block;
+    }
+
+    .profile-image.dark-image {
+        display: none;
+    }
+
+    [data-theme="dark"] .profile-image.light-image {
+        display: none;
+    }
+
+    [data-theme="dark"] .profile-image.dark-image {
+        display: block;
     }
 
     .footer-content {
