@@ -9,3 +9,7 @@ permalink: pretty
 exclude:
   - README.md
   - .gitignore
+
+# GitHub Pages / Jekyll skips dot-directories unless they are included.
+include:
+  - .well-known

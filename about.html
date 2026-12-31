@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About - Daryn Ongera</title>
+    <meta name="description" content="Hi, I'm Daryn. I work as a Security Engineer at Value Chain Factory, and I spend much of my time on backend and systems engineering.">
+    <link rel="canonical" href="https://ongeradaryn.blog/about.html">
     <meta property="og:title" content="About - Daryn Ongera" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ongeradaryn.blog/about.html" />
@@ -23,17 +25,17 @@
     (function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
     </script>
 
-    <link rel="stylesheet" href="styles.css?v=11">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script src="assets/theme.js"></script>
+        <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css?v=13">
+    <script src="assets/theme.js" defer></script>
 </head>
 <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header>
         <div class="header-content">
             <a href="index.html" class="logo">
-                <img src="images/icon.jpeg" alt="" class="logo-image" width="28" height="28">
+                <img src="images/logo.jpeg" alt="" class="logo-image" width="28" height="28">
                 <span>Daryn Ongera</span>
             </a>
             <div class="header-right">
@@ -41,33 +43,34 @@
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sun-icon active"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="moon-icon"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
                 </button>
-                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
             </button>
-            <nav class="nav-menu">
+            <nav class="nav-menu" aria-label="Primary">
                 <a href="index.html">Home</a>
                 <a href="system-architecture.html">System Architecture</a>
                 <a href="distributed-systems.html">Distributed Systems</a>
                 <a href="cybersecurity.html">Cybersecurity</a>
                 <a href="projects.html">Projects</a>
                 <a href="about.html" class="active">About</a>
-                <a href="contact.html">Contact</a>
+                    <a href="now/">Now</a>
+                    <a href="contact.html">Contact</a>
             </nav>
             </div>
         </div>
     </header>
 
-    <main>
+    <main id="content">
         <section class="content-section">
             <div class="section-header">
                 <h1>About Me</h1>
             </div>
             
             <div class="profile-section profile-wrap">
-                <img src="images/icon.jpeg" alt="Daryn Ongera" class="profile-image light-image">
-                <img src="images/icon-dark.jpeg" alt="Daryn Ongera" class="profile-image dark-image">
+                <picture><source type="image/avif" srcset="images/icon.avif"><source type="image/webp" srcset="images/icon.webp"><img src="images/icon.jpeg" alt="Daryn Ongera" class="profile-image light-image" fetchpriority="high" width="440" height="440"></picture>
+                <picture><source type="image/avif" srcset="images/icon-dark.avif"><source type="image/webp" srcset="images/icon-dark.webp"><img src="images/icon-dark.jpeg" alt="Daryn Ongera" class="profile-image dark-image" width="440" height="440"></picture>
                 <h2>Security Engineer</h2>
                 <p>
                     Hi, I'm Daryn. I work as a <strong>Security Engineer</strong> at <strong>Value Chain Factory</strong>. Outside of the security work, I spend much of my time on backend and systems engineering. I graduated from <strong>Strathmore University</strong> with a BSc in Informatics and Computer Science.
@@ -164,19 +167,19 @@
                         <div class="carousel-slide">
                             <a href="https://wakatime.com" target="_blank" rel="noopener noreferrer">
                                 <img src="https://wakatime.com/share/@50b41ddf-bd05-4abf-9a01-63eeb1138150/425dc632-58c9-47eb-9bb5-a0cd4bf76294.png" 
-                                     alt="WakaTime Coding Statistics - Languages and Time Tracking" />
+                                     alt="WakaTime Coding Statistics - Languages and Time Tracking" width="800" height="600" loading="lazy" decoding="async">
                             </a>
                         </div>
                         <div class="carousel-slide">
                             <a href="https://wakatime.com" target="_blank" rel="noopener noreferrer">
                                 <img src="https://wakatime.com/share/@50b41ddf-bd05-4abf-9a01-63eeb1138150/39347f53-59c4-4eaf-aa49-4ac8bb4408ee.png" 
-                                     alt="WakaTime Coding Statistics - Project Activity and Patterns" />
+                                     alt="WakaTime Coding Statistics - Project Activity and Patterns" width="800" height="600" loading="lazy" decoding="async">
                             </a>
                         </div>
                         <div class="carousel-slide">
                             <a href="https://wakatime.com" target="_blank" rel="noopener noreferrer">
                                 <img src="https://wakatime.com/share/@50b41ddf-bd05-4abf-9a01-63eeb1138150/c6c3b982-3b0f-4aef-ba67-d29ace172bb2.png" 
-                                     alt="WakaTime Coding Statistics - Additional Metrics" />
+                                     alt="WakaTime Coding Statistics - Additional Metrics" width="800" height="600" loading="lazy" decoding="async">
                             </a>
                         </div>
                     </div>
@@ -222,6 +225,7 @@
             <div class="footer-links">
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
+                <a href="now/">Now</a>
                 <a href="contact.html">Contact</a>
                 <a href="sitemap.xml">Sitemap</a>
             </div>
@@ -314,5 +318,10 @@
             }
         });
     </script>
+    <!--
+    GoatCounter is disabled. Create an account at https://www.goatcounter.com,
+    replace YOURCODE, and uncomment the script.
+    <script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    -->
 </body>
 </html>

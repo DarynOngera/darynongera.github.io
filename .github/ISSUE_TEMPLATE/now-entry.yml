@@ -1,0 +1,64 @@
+name: New /now entry
+description: Add a dated entry to the /now notebook.
+title: "[now] "
+labels:
+  - now-entry
+body:
+  - type: input
+    id: month_place
+    attributes:
+      label: Month & place
+      description: Used as the entry heading.
+      placeholder: January 2027 · Nairobi
+      value: January 2027 · Nairobi
+    validations:
+      required: true
+  - type: textarea
+    id: work
+    attributes:
+      label: Work
+      description: Markdown is allowed.
+    validations:
+      required: false
+  - type: textarea
+    id: building
+    attributes:
+      label: Building
+      description: Markdown is allowed.
+    validations:
+      required: false
+  - type: textarea
+    id: learning
+    attributes:
+      label: Learning
+      description: Markdown is allowed.
+    validations:
+      required: false
+  - type: textarea
+    id: reading
+    attributes:
+      label: Reading
+      description: Markdown is allowed.
+    validations:
+      required: false
+  - type: textarea
+    id: contributing
+    attributes:
+      label: Contributing
+      description: Markdown is allowed.
+    validations:
+      required: false
+  - type: textarea
+    id: speaking
+    attributes:
+      label: Speaking
+      description: Markdown is allowed.
+    validations:
+      required: false
+  - type: textarea
+    id: other
+    attributes:
+      label: Other notes
+      description: Markdown is allowed.
+    validations:
+      required: false
