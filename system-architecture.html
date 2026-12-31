@@ -4,14 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>System Architecture - Daryn Ongera</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="images/icon.jpeg">
+    <link rel="stylesheet" href="styles.css?v=6">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="assets/theme.js"></script>
 </head>
 <body>
     <header>
         <div class="header-content">
-            <a href="index.html" class="logo">Daryn Ongera</a>
-            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+            <a href="index.html" class="logo">
+                <img src="images/icon.jpeg" alt="" class="logo-image" width="28" height="28">
+                <span>Daryn Ongera</span>
+            </a>
+            <div class="header-right">
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sun-icon active"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="moon-icon"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
@@ -25,6 +35,7 @@
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
             </nav>
+            </div>
         </div>
     </header>
 
@@ -32,7 +43,7 @@
         <section class="content-section">
             <div class="section-header">
                 <h1>System Architecture</h1>
-                <p>Deep dives into building scalable, maintainable systems and architectural patterns.</p>
+                <p>Notes on scalable, maintainable systems and architectural patterns.</p>
             </div>
             
             <div class="article-list">
@@ -46,8 +57,7 @@
                         <a href="posts/microservices-architecture.html">Understanding Microservices Architecture</a>
                     </h2>
                     <p class="article-excerpt">
-                        Microservices architecture has revolutionized how we build and deploy applications at scale. 
-                        Learn about the benefits, challenges, and best practices for implementing microservices in your organization.
+                        Microservices break applications into smaller services. This piece covers the benefits, challenges, and practical trade-offs.
                     </p>
                     <a href="posts/microservices-architecture.html" class="read-more">Read More</a>
                 </article>
@@ -75,13 +85,12 @@
                         <span>6 min read</span>
                     </div>
                     <h2 class="article-title">
-                        <a href="posts/caching-strategies.html">Advanced Caching Strategies for High-Performance Systems</a>
+                        <a href="blog.html">Advanced Caching Strategies for High-Performance Systems</a>
                     </h2>
                     <p class="article-excerpt">
-                        Master caching strategies from in-memory to distributed caches. Learn when to use Redis, Memcached, 
-                        and CDNs to optimize your application's performance and reduce database load.
+                        Caching from in-memory stores to Redis, Memcached, and CDNs, and when each one helps.
                     </p>
-                    <a href="posts/caching-strategies.html" class="read-more">Read More</a>
+                    <a href="blog.html" class="read-more">Read More</a>
                 </article>
             </div>
         </section>
@@ -95,7 +104,7 @@
                 <a href="contact.html">Contact</a>
                 <a href="sitemap.xml">Sitemap</a>
             </div>
-            <p class="copyright">&copy; 2025 Daryn Ongera. All rights reserved.</p>
+            <p class="copyright">&copy; 2026 Daryn Ongera. All rights reserved.</p>
         </div>
     </footer>
     <script>
