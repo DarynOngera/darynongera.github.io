@@ -1,20 +1,46 @@
-(function() {
+(function () {
     const STORAGE_KEY = 'theme';
     const THEME_ATTR = 'data-theme';
-    
-    function getTheme() {
-        return localStorage.getItem(STORAGE_KEY) || 'light';
+
+    function storedTheme() {
+        try {
+            const value = localStorage.getItem(STORAGE_KEY);
+            return value === 'light' || value === 'dark' ? value : null;
+        } catch (e) {
+            return null;
+        }
     }
-    
-    function setTheme(theme) {
+
+    function systemTheme() {
+        try {
+            return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        } catch (e) {
+            return 'dark';
+        }
+    }
+
+    function resolveTheme() {
+        return storedTheme() || systemTheme();
+    }
+
+    function applyTheme(theme) {
         document.documentElement.setAttribute(THEME_ATTR, theme);
-        localStorage.setItem(STORAGE_KEY, theme);
+        document.documentElement.style.colorScheme = theme;
         updateIcons(theme);
     }
-    
+
+    function persistTheme(theme) {
+        try {
+            localStorage.setItem(STORAGE_KEY, theme);
+        } catch (e) {
+            /* ignore quota / private mode */
+        }
+        applyTheme(theme);
+    }
+
     function updateIcons(theme) {
         const toggles = document.querySelectorAll('.theme-toggle');
-        toggles.forEach(function(toggle) {
+        toggles.forEach(function (toggle) {
             const sun = toggle.querySelector('.sun-icon');
             const moon = toggle.querySelector('.moon-icon');
             if (sun && moon) {
@@ -26,27 +52,32 @@
                     moon.classList.remove('active');
                 }
             }
+            toggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+            toggle.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
         });
     }
-    
+
     function toggleTheme() {
-        const current = getTheme();
-        const next = current === 'light' ? 'dark' : 'light';
-        setTheme(next);
+        const next = resolveTheme() === 'light' ? 'dark' : 'light';
+        persistTheme(next);
     }
-    
-    // Apply theme immediately before page renders
-    const savedTheme = getTheme();
-    if (savedTheme === 'dark') {
-        document.documentElement.setAttribute(THEME_ATTR, 'dark');
-    }
-    
-    // Initialize toggles after DOM loads
-    document.addEventListener('DOMContentLoaded', function() {
-        const toggles = document.querySelectorAll('.theme-toggle');
-        toggles.forEach(function(toggle) {
+
+    applyTheme(resolveTheme());
+
+    document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.theme-toggle').forEach(function (toggle) {
             toggle.addEventListener('click', toggleTheme);
         });
-        updateIcons(savedTheme);
+        updateIcons(resolveTheme());
     });
+
+    try {
+        window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', function () {
+            if (!storedTheme()) {
+                applyTheme(systemTheme());
+            }
+        });
+    } catch (e) {
+        /* matchMedia unavailable */
+    }
 })();

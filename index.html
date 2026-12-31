@@ -7,7 +7,9 @@
     <meta property="og:title" content="Daryn Ongera - Security Engineer" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ongeradaryn.blog/" />
-    <meta property="og:image" content="https://ongeradaryn.blog/images/icon.jpeg" />
+    <meta property="og:image" content="https://ongeradaryn.blog/images/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:description" content="I am a Security Engineer at Value Chain Factory. Outside of my security work, I spend much of my time on software development, particularly backend and systems engineering." />
     <meta property="og:site_name" content="Daryn Ongera" />
     <meta name="twitter:card" content="summary_large_image">
@@ -15,9 +17,13 @@
     <meta name="twitter:creator" content="@xngxrxx">
     <meta name="twitter:title" content="Daryn Ongera - Security Engineer">
     <meta name="twitter:description" content="I am a Security Engineer at Value Chain Factory. Outside of my security work, I spend much of my time on software development, particularly backend and systems engineering.">
-    <meta name="twitter:image" content="https://ongeradaryn.blog/images/icon.jpeg">
+    <meta name="twitter:image" content="https://ongeradaryn.blog/images/og.png">
     <link rel="icon" type="image/png" href="images/icon.jpeg">
-    <link rel="stylesheet" href="styles.css?v=10">
+    <script>
+    (function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
+    </script>
+
+    <link rel="stylesheet" href="styles.css?v=11">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -71,6 +77,16 @@
                     I aim to be a jack of all trades and a master of <strong>one</strong>.
                 </p>
             </div>
+
+            <aside class="highlights" aria-label="Highlights">
+                <p class="highlights-label">Highlights</p>
+                <ul>
+                    <li>Oracle GreenTech Hackathon 2025 winner, team CrackedDevs, AquaPredict</li>
+                    <li>PesaLink FinTech Hackathon 2025 champion</li>
+                    <li>Cashia/droidconKE 2025 2nd place</li>
+                    <li>Invited speaker, Oracle GreenTech Hackathon 2nd-edition workshop, Oct 2026</li>
+                </ul>
+            </aside>
 
             <div class="section-header">
                 <h2>Technical Expertise</h2>
@@ -153,160 +169,113 @@
             </div>
         </section>
 
-        <section class="content-section">
+        <section class="content-section" id="work">
             <div class="section-header">
-                <h2>Featured Projects</h2>
+                <h2>Work</h2>
             </div>
-            <div class="projects-grid featured-grid">
-                <div class="project-item featured">
-                    <div class="project-header">
-                        <h2>Relic</h2>
-                        <div class="project-meta">
-                            <span class="project-tag">Databases, Bash, System Design, DDIA</span>
-                        </div>
+            <div class="work-list">
+                <article class="work-item">
+                    <h3><a href="https://github.com/DarynOngera/nyx">Nyx</a></h3>
+                    <p>Reproducible security triage for web applications and compiled binaries. One command writes a run directory of facts that can be diffed and handed to the next step.</p>
+                    <div class="work-tags"><span>Go</span><span>Security</span></div>
+                    <div class="work-links">
+                        <a href="https://github.com/DarynOngera/nyx">Repository</a>
                     </div>
-                    <p class="project-description">
-                        A production-grade append-only key-value database implemented in pure Bash. Seven chapters covering the core ideas from Designing Data-Intensive Applications.
-                    </p>
-                    <div class="project-links">
-                        <a href="https://github.com/DarynOngera/relic" class="project-link">View Code</a>
-                        <a href="posts/ddia-concepts-in-bash.html" class="project-link">Read Write-up</a>
+                </article>
+                <article class="work-item">
+                    <h3><a href="https://github.com/apalis-dev">Apalis</a></h3>
+                    <p>Merged contributions to the Apalis Rust job-queue backends: a MariaDB compatibility fix and the 1.0.0 port in apalis-mysql, plus single-pass queue statistics and recent-task indexes in apalis-sqlite and apalis-postgres.</p>
+                    <div class="work-tags"><span>Rust</span><span>MySQL</span><span>SQLite</span><span>PostgreSQL</span></div>
+                    <div class="work-links">
+                        <a href="https://github.com/apalis-dev/apalis-mysql/pull/101">apalis-mysql #101</a>
+                        <a href="https://github.com/apalis-dev/apalis-mysql/pull/70">apalis-mysql #70</a>
+                        <a href="https://github.com/apalis-dev/apalis-sqlite/pull/120">apalis-sqlite #120</a>
+                        <a href="https://github.com/apalis-dev/apalis-postgres/pull/124">apalis-postgres #124</a>
                     </div>
-                </div>
-
-                <div class="project-item featured">
-                    <div class="project-header">
-                        <h2>SearchService</h2>
-                        <div class="project-meta">
-                            <span class="project-tag">Elixir, Search Engine, Microservice, Phoenix</span>
-                        </div>
+                </article>
+                <article class="work-item">
+                    <h3><a href="https://hex.pm/packages/servcore">servcore</a></h3>
+                    <p>A minimal, forkable Elixir server with HTTP routing, background job queueing, and pluggable persistence.</p>
+                    <div class="work-tags"><span>Elixir</span><span>Hex</span></div>
+                    <div class="work-links">
+                        <a href="https://hex.pm/packages/servcore">hex.pm/packages/servcore</a>
                     </div>
-                    <p class="project-description">
-                        A high-performance, standalone Elixir search microservice using an inverted index with TF-IDF ranking and fuzzy matching. Optimized for 150k+ documents with sub-50ms query latency. Load tested: 9.9M requests with 0 failures.
-                    </p>
-                    <div class="project-links">
-                        <a href="https://github.com/DarynOngera/oracle" class="project-link">View Code</a>
-                        <a href="search-report.html" class="project-link">View Report</a>
+                </article>
+                <article class="work-item">
+                    <h3><a href="https://hex.pm/packages/fort_audit">fort_audit</a></h3>
+                    <p>Atomic audit logging for Elixir/Phoenix: dual-routes to PostgreSQL and structured JSON logs.</p>
+                    <div class="work-tags"><span>Elixir</span><span>Phoenix</span><span>PostgreSQL</span></div>
+                    <div class="work-links">
+                        <a href="https://hex.pm/packages/fort_audit">hex.pm/packages/fort_audit</a>
                     </div>
-                </div>
-
-                <div class="project-item">
-                    <div class="project-header">
-                        <h2>ML-powered SOC Threat Detection Assistant</h2>
-                        <div class="project-meta">
-                            <span class="project-tag">Cybersecurity, Machine Learning, Python</span>
-                        </div>
+                </article>
+                <article class="work-item">
+                    <h3><a href="https://github.com/DarynOngera/relic">Relic</a></h3>
+                    <p>An append-only key-value database in Bash, covering append-only logs, write-ahead logs, compaction, checksums, concurrency, transactions, and LSM trees.</p>
+                    <div class="work-tags"><span>Bash</span><span>Databases</span></div>
+                    <div class="work-links">
+                        <a href="https://github.com/DarynOngera/relic">Repository</a>
+                        <a href="posts/ddia-concepts-in-bash.html">Write-up</a>
                     </div>
-                    <p class="project-description">
-                        Uses machine learning (LSTM-autoencoder) for anomaly-based detection of novel, signature-less attacks. Integrates NLP for contextualized threat insights.
-                    </p>
-                    <div class="project-links">
-                        <a href="https://github.com/DarynOngera/SOC-assistant" class="project-link">View Code</a>
+                </article>
+                <article class="work-item">
+                    <h3><a href="https://github.com/DarynOngera/oracle">SearchService</a></h3>
+                    <p>A standalone Elixir search microservice using an inverted index with TF-IDF ranking and fuzzy matching.</p>
+                    <div class="work-tags"><span>Elixir</span><span>Phoenix</span><span>Search</span></div>
+                    <div class="work-links">
+                        <a href="https://github.com/DarynOngera/oracle">Repository</a>
+                        <a href="search-report.html">Report</a>
                     </div>
-                </div>
-
-                <div class="project-item">
-                    <div class="project-header">
-                        <h3>URLXpanda</h3>
-                        <div class="project-meta">
-                            <span class="project-tag">Security, Rust, WASM</span>
-                        </div>
-                    </div>
-                    <p class="project-description">
-                        A multi-platform URL expansion tool built with Rust that safely expands shortened URLs and provides rich link previews with security indicators.
-                    </p>
-                    <div class="project-links">
-                        <a href="https://urlxpanda.onrender.com/" class="project-link">Live Demo</a>
-                    </div>
-                </div>
-
-                <div class="project-item">
-                    <div class="project-header">
-                        <h3>EnvSync</h3>
-                        <div class="project-meta">
-                            <span class="project-tag">Dev Tools, Security, CLI</span>
-                        </div>
-                    </div>
-                    <p class="project-description">
-                        A secure secret synchronization system for development teams. Replaces unsafe secret sharing with controlled access, auditability, and predictable local environment setup.
-                    </p>
-                    <div class="project-links">
-                        <a href="https://github.com/DarynOngera/envsync" class="project-link">View Code</a>
-                    </div>
-                </div>
+                </article>
             </div>
-            <div class="text-center mt-3">
-                <a href="projects.html" class="read-more">View All Projects</a>
+            <div class="mt-3">
+                <a href="projects.html" class="read-more">View all work</a>
             </div>
         </section>
 
-        <section class="content-section">
+        <section class="content-section" id="writing">
             <div class="section-header">
-                <h2>Latest Writings</h2>
+                <h2>Writing</h2>
             </div>
-            <div class="article-list">
-                <article class="article-item">
-                    <div class="article-meta">
-                        <span class="article-tag">System Design</span>
-                        <span>•</span>
-                        <span>15 min read</span>
+            <ol class="writing-list">
+                <li class="writing-item">
+                    <time class="writing-date" datetime="2026-06-16">16 Jun 2026</time>
+                    <div>
+                        <h3><a href="posts/ddia-concepts-in-bash.html">DDIA concepts, in 800 lines of Bash</a></h3>
+                        <p>Every idea that powers Postgres and Kafka, shown in shell script you can read without a compiler.</p>
                     </div>
-                    <h3 class="article-title">
-                        <a href="posts/ddia-concepts-in-bash.html">DDIA concepts, in 800 lines of Bash</a>
-                    </h3>
-                    <p class="article-excerpt">
-                        Every idea that powers Postgres and Kafka — shown in shell script you can read without a compiler. Seven chapters covering append-only logs, WALs, compaction, checksums, concurrency, transactions, and LSM trees.
-                    </p>
-                    <a href="posts/ddia-concepts-in-bash.html" class="read-more">Read full article</a>
-                </article>
-
-                <article class="article-item">
-                    <div class="article-meta">
-                        <span class="article-tag">Security</span>
-                        <span>•</span>
-                        <span>3 min read</span>
+                </li>
+                <li class="writing-item">
+                    <time class="writing-date" datetime="2025-01-15">15 Jan 2025</time>
+                    <div>
+                        <h3><a href="posts/zero-trust-architecture.html">Exploring Zero Trust Architecture</a></h3>
+                        <p>Zero Trust moves away from "trust but verify" and works on "never trust, always verify."</p>
                     </div>
-                    <h3 class="article-title">
-                        <a href="posts/zero-trust-architecture.html">Exploring Zero Trust Architecture</a>
-                    </h3>
-                    <p class="article-excerpt">
-                        Zero Trust changes how we approach network security. It moves away from "trust but verify" and works on "never trust, always verify."
-                    </p>
-                    <a href="posts/zero-trust-architecture.html" class="read-more">Read full article</a>
-                </article>
-
-                <article class="article-item">
-                    <div class="article-meta">
-                        <span class="article-tag">System Design</span>
-                        <span>•</span>
-                        <span>3 min read</span>
+                </li>
+                <li class="writing-item">
+                    <time class="writing-date" datetime="2025-01-10">10 Jan 2025</time>
+                    <div>
+                        <h3><a href="posts/microservices-architecture.html">Understanding Microservices Architecture</a></h3>
+                        <p>Microservices break a monolith into smaller, independent services so applications can scale and stay easier to maintain.</p>
                     </div>
-                    <h3 class="article-title">
-                        <a href="posts/microservices-architecture.html">Understanding Microservices Architecture</a>
-                    </h3>
-                    <p class="article-excerpt">
-                        Microservices break a monolith into smaller, independent services so applications can scale and stay easier to maintain.
-                    </p>
-                    <a href="posts/microservices-architecture.html" class="read-more">Read full article</a>
-                </article>
-
-                <article class="article-item">
-                    <div class="article-meta">
-                        <span class="article-tag">Distributed Systems</span>
-                        <span>•</span>
-                        <span>3 min read</span>
+                </li>
+                <li class="writing-item">
+                    <time class="writing-date" datetime="2025-01-05">5 Jan 2025</time>
+                    <div>
+                        <h3><a href="posts/cap-theorem-explained.html">The CAP Theorem Explained</a></h3>
+                        <p>A distributed system can provide at most two of consistency, availability, and partition tolerance.</p>
                     </div>
-                    <h3 class="article-title">
-                        <a href="posts/cap-theorem-explained.html">The CAP Theorem Explained</a>
-                    </h3>
-                    <p class="article-excerpt">
-                        The CAP theorem says a distributed system can provide at most two of consistency, availability, and partition tolerance.
-                    </p>
-                    <a href="posts/cap-theorem-explained.html" class="read-more">Read full article</a>
-                </article>
-            </div>
-            <div class="text-center mt-3">
-                <a href="blog.html" class="read-more">Read All Articles</a>
+                </li>
+                <li class="writing-item">
+                    <time class="writing-date" datetime="2025-01-03">3 Jan 2025</time>
+                    <div>
+                        <h3><a href="posts/load-balancing-strategies.html">Load Balancing Strategies</a></h3>
+                        <p>Load balancing strategies used in distributed systems to spread traffic across multiple servers.</p>
+                    </div>
+                </li>
+            </ol>
+            <div class="mt-3">
+                <a href="blog.html" class="read-more">All writing</a>
             </div>
         </section>
     </main>
