@@ -26,10 +26,14 @@
     --shadow-clean: none;
     --success-color: #0f766e;
     --success-bg: #f0fdfa;
-    --content-width: 54rem;
+    --content-width: 52rem;
     --header-height: 3.75rem;
-    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+    --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --step-body: clamp(1.0625rem, 0.35vw + 1rem, 1.125rem);
+    --step-h1: clamp(1.85rem, 1.6vw + 1.35rem, 2.35rem);
+    --step-h2: clamp(1.28rem, 0.7vw + 1.1rem, 1.5rem);
+    --step-h3: clamp(1.08rem, 0.35vw + 1rem, 1.2rem);
 }
 
 [data-theme="dark"] {
@@ -70,12 +74,15 @@ html {
 
 body {
     font-family: var(--font-sans);
-    line-height: 1.65;
+    line-height: 1.68;
     color: var(--text-primary);
     background-color: var(--bg-primary);
-    font-size: 16px;
+    font-size: var(--step-body);
     font-weight: 400;
     min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
 }
 
 img,
@@ -92,31 +99,33 @@ button:focus-visible {
 
 h1, h2, h3, h4, h5, h6 {
     font-weight: 600;
-    line-height: 1.25;
-    margin-bottom: 1rem;
+    line-height: 1.22;
+    margin-bottom: 0.85rem;
     color: var(--gray-900);
-    letter-spacing: -0.02em;
+    letter-spacing: -0.025em;
 }
 
 h1 {
-    font-size: 2.25rem;
+    font-size: var(--step-h1);
     font-weight: 600;
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.7rem;
 }
 
 h2 {
-    font-size: 1.5rem;
+    font-size: var(--step-h2);
+    letter-spacing: -0.02em;
 }
 
 h3 {
-    font-size: 1.2rem;
+    font-size: var(--step-h3);
+    letter-spacing: -0.015em;
 }
 
 p {
     margin-bottom: 1rem;
     color: var(--text-secondary);
-    font-size: 1rem;
-    line-height: 1.65;
+    font-size: 1em;
+    line-height: 1.68;
     text-align: justify;
     hyphens: auto;
     -webkit-hyphens: auto;
@@ -229,9 +238,11 @@ header {
 .nav-menu a {
     text-decoration: none;
     color: var(--text-secondary);
+    font-family: var(--font-mono);
     font-weight: 500;
-    font-size: 0.9rem;
-    padding: 0.5rem 0.65rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.01em;
+    padding: 0.5rem 0.6rem;
     border-bottom: 1px solid transparent;
     white-space: nowrap;
 }
@@ -285,7 +296,7 @@ header {
     transform: translateY(-50%) rotate(-45deg);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 980px) {
     .mobile-menu-toggle {
         display: flex;
     }
@@ -448,21 +459,29 @@ main {
     margin-bottom: 1rem;
 }
 
-.profile-wrap {
+.profile-section.profile-wrap {
     display: block;
     max-width: none;
     margin: 0 0 1.75rem;
 }
 
-.profile-wrap::after {
+.profile-section.profile-wrap::after {
     content: "";
     display: table;
     clear: both;
 }
 
-.profile-wrap .profile-image {
+.profile-section.profile-wrap .profile-image {
     float: left;
-    margin: 0.15rem 1.5rem 0.85rem 0;
+    width: 220px;
+    max-width: 220px;
+    height: auto;
+    margin: 0.2rem 1.4rem 0.9rem 0;
+}
+
+.profile-wrap + .section-header,
+.content-section:has(.profile-wrap) + .content-section {
+    clear: both;
 }
 
 /* Skills */
@@ -475,8 +494,9 @@ main {
 .skill-category h3 {
     color: var(--gray-900);
     margin-bottom: 0.35rem;
-    font-size: 0.8rem;
-    font-weight: 600;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
     letter-spacing: 0.06em;
     text-transform: uppercase;
 }
@@ -560,7 +580,8 @@ main {
 
 .article-tag {
     color: var(--text-secondary);
-    font-size: 0.82rem;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
     font-weight: 500;
 }
 
@@ -644,7 +665,8 @@ main {
 
 .project-tag {
     color: var(--text-light);
-    font-size: 0.82rem;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
     font-weight: 500;
 }
 
@@ -1635,8 +1657,10 @@ footer {
         max-width: none;
     }
 
-    .profile-wrap .profile-image {
+    .profile-section.profile-wrap .profile-image {
         float: none;
+        width: 168px;
+        max-width: 168px;
         margin: 0 auto 1rem;
     }
 
