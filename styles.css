@@ -117,6 +117,23 @@ p {
     color: var(--text-secondary);
     font-size: 1rem;
     line-height: 1.65;
+    text-align: justify;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+}
+
+footer p,
+.copyright,
+.section-header p,
+.gallery-caption p,
+.download-note,
+.code-block p,
+.terminal-body p,
+.terminal-output,
+.stats-carousel p {
+    text-align: left;
+    hyphens: manual;
+    -webkit-hyphens: manual;
 }
 
 strong {
@@ -1654,6 +1671,12 @@ footer {
 }
 
 @media (max-width: 480px) {
+    p {
+        text-align: left;
+        hyphens: manual;
+        -webkit-hyphens: manual;
+    }
+
     h1,
     .section-header h1 {
         font-size: 1.65rem;
