@@ -4,14 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Distributed Systems - Daryn Ongera</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="images/icon.jpeg">
+    <link rel="stylesheet" href="styles.css?v=6">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="assets/theme.js"></script>
 </head>
 <body>
     <header>
         <div class="header-content">
-            <a href="index.html" class="logo">Daryn Ongera</a>
-            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+            <a href="index.html" class="logo">
+                <img src="images/icon.jpeg" alt="" class="logo-image" width="28" height="28">
+                <span>Daryn Ongera</span>
+            </a>
+            <div class="header-right">
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sun-icon active"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="moon-icon"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
@@ -25,6 +35,7 @@
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
             </nav>
+            </div>
         </div>
     </header>
 
@@ -32,7 +43,7 @@
         <section class="content-section">
             <div class="section-header">
                 <h1>Distributed Systems</h1>
-                <p>Exploring the complexities of building reliable, scalable distributed systems and their trade-offs.</p>
+                <p>Notes on reliable, scalable distributed systems and their trade-offs.</p>
             </div>
             
             <div class="article-list">
@@ -43,13 +54,13 @@
                         <span>6 min read</span>
                     </div>
                     <h2 class="article-title">
-                        <a href="posts/cap-theorem.html">Understanding the CAP Theorem</a>
+                        <a href="posts/cap-theorem-explained.html">Understanding the CAP Theorem</a>
                     </h2>
                     <p class="article-excerpt">
                         The CAP theorem is fundamental to understanding distributed systems. Learn about the trade-offs between 
                         Consistency, Availability, and Partition tolerance, and how they influence system design decisions.
                     </p>
-                    <a href="posts/cap-theorem.html" class="read-more">Read More</a>
+                    <a href="posts/cap-theorem-explained.html" class="read-more">Read More</a>
                 </article>
                 
                 <article class="article-item">
@@ -59,13 +70,12 @@
                         <span>8 min read</span>
                     </div>
                     <h2 class="article-title">
-                        <a href="posts/raft-consensus.html">Raft Consensus Algorithm Explained</a>
+                        <a href="blog.html">Raft Consensus Algorithm Explained</a>
                     </h2>
                     <p class="article-excerpt">
-                        Dive deep into the Raft consensus algorithm, a cornerstone of modern distributed systems. 
-                        Understand leader election, log replication, and how Raft ensures consistency across nodes.
+                        Raft consensus: leader election, log replication, and how nodes stay consistent.
                     </p>
-                    <a href="posts/raft-consensus.html" class="read-more">Read More</a>
+                    <a href="blog.html" class="read-more">Read More</a>
                 </article>
                 
                 <article class="article-item">
@@ -75,13 +85,13 @@
                         <span>7 min read</span>
                     </div>
                     <h2 class="article-title">
-                        <a href="posts/microservices-patterns.html">Microservices Design Patterns</a>
+                        <a href="posts/microservices-architecture.html">Microservices Design Patterns</a>
                     </h2>
                     <p class="article-excerpt">
                         Explore essential microservices patterns including service discovery, circuit breakers, 
                         and event sourcing. Learn when and how to apply these patterns in your distributed architecture.
                     </p>
-                    <a href="posts/microservices-patterns.html" class="read-more">Read More</a>
+                    <a href="posts/microservices-architecture.html" class="read-more">Read More</a>
                 </article>
                 
                 <article class="article-item">
@@ -93,13 +103,12 @@
                         <span>August 7, 2025</span>
                     </div>
                     <h2 class="article-title">
-                        <a href="posts/distributed-caching.html">Distributed Caching Strategies</a>
+                        <a href="blog.html">Distributed Caching Strategies</a>
                     </h2>
                     <p class="article-excerpt">
-                        Master distributed caching with Redis and Memcached. Learn about cache invalidation, 
-                        consistency models, and how to design cache-friendly architectures.
+                        Distributed caching with Redis and Memcached, including invalidation and consistency.
                     </p>
-                    <a href="posts/distributed-caching.html" class="read-more">Read More</a>
+                    <a href="blog.html" class="read-more">Read More</a>
                 </article>
 
                 <article class="article-item">
@@ -111,13 +120,13 @@
                         <span>August 4, 2025</span>
                     </div>
                     <h2 class="article-title">
-                        <a href="posts/eventual-consistency.html">Eventual Consistency in Practice</a>
+                        <a href="blog.html">Eventual Consistency in Practice</a>
                     </h2>
                     <p class="article-excerpt">
                         Understanding eventual consistency models and their implementation in real-world systems. 
                         Learn about conflict resolution, vector clocks, and designing for eventual consistency.
                     </p>
-                    <a href="posts/eventual-consistency.html" class="read-more">Read More</a>
+                    <a href="blog.html" class="read-more">Read More</a>
                 </article>
 
                 <article class="article-item">
@@ -132,8 +141,7 @@
                         <a href="posts/load-balancing-strategies.html">Load Balancing Strategies for Distributed Systems</a>
                     </h2>
                     <p class="article-excerpt">
-                        Explore different load balancing algorithms and their trade-offs. From round-robin to consistent hashing, 
-                        learn how to distribute traffic effectively across your distributed infrastructure.
+                        Load balancing algorithms and their trade-offs, from round-robin to consistent hashing.
                     </p>
                     <a href="posts/load-balancing-strategies.html" class="read-more">Read More</a>
                 </article>
@@ -188,7 +196,7 @@
                 <a href="contact.html">Contact</a>
                 <a href="sitemap.xml">Sitemap</a>
             </div>
-            <p class="copyright">&copy; 2025 Daryn Ongera. All rights reserved.</p>
+            <p class="copyright">&copy; 2026 Daryn Ongera. All rights reserved.</p>
         </div>
     </footer>
     <script>
