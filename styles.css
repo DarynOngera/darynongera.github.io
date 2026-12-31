@@ -1987,6 +1987,79 @@ footer {
     font-size: 0.9rem;
 }
 
+.now-entry {
+    padding: 0 0 1.25rem;
+    margin: 0 0 1.25rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.now-entry:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.now-date {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--text-secondary);
+    margin: 0 0 0.7rem;
+}
+
+.now-date::before {
+    content: "";
+    display: inline-block;
+    width: 1.15rem;
+    height: 2px;
+    margin-right: 0.55rem;
+    background: var(--primary-color);
+    vertical-align: 0.2rem;
+}
+
+.now-entry-latest .now-date {
+    color: var(--text-primary);
+    font-size: 0.86rem;
+}
+
+.now-entry-archive {
+    opacity: 0.92;
+}
+
+.now-entry-archive .now-body {
+    color: var(--text-secondary);
+    font-size: 0.96rem;
+}
+
+.now-body ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.now-body li,
+.now-body p {
+    margin: 0 0 0.55rem;
+    text-align: left;
+    hyphens: manual;
+    -webkit-hyphens: manual;
+}
+
+.now-body li:last-child,
+.now-body p:last-child {
+    margin-bottom: 0;
+}
+
+.now-body a {
+    color: var(--primary-color);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.now-body strong {
+    color: var(--text-primary);
+}
+
 /* Utilities */
 .text-center { text-align: center; }
 .text-left { text-align: left; }

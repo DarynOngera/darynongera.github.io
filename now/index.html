@@ -26,8 +26,9 @@
     </script>
     <link rel="preload" href="../fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../styles.css?v=12">
+    <link rel="stylesheet" href="../styles.css?v=13">
     <script src="../assets/theme.js" defer></script>
+    <script src="../assets/now.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#content">Skip to content</a>
@@ -64,49 +65,22 @@
             <div class="section-header">
                 <h1>Now</h1>
             </div>
-            <p class="now-updated">Updated January 2027 · Nairobi</p>
-
-            <ul class="now-list">
-                <li class="now-item">
-                    <span class="now-label">Work</span>
-                    <div>
-                        <p>Security engineering at Value Chain Factory.</p>
+            <div id="now-log" data-source="../now.md">
+                <article class="now-entry now-entry-latest">
+                    <h2 class="now-date">January 2027 · Nairobi</h2>
+                    <div class="now-body">
+                        <ul>
+                            <li><strong>Work:</strong> Security engineering at Value Chain Factory.</li>
+                            <li><strong>Building:</strong> Nyx, a Go security triage tool (<a href="https://github.com/DarynOngera/nyx">github.com/DarynOngera/nyx</a>). Also chipping away at <a href="https://hex.pm/packages/servcore">servcore</a> and <a href="https://hex.pm/packages/fort_audit">fort_audit</a> in Elixir.</li>
+                            <li><strong>Contributing:</strong> Background-job backends for Apalis in Rust (<a href="https://github.com/apalis-dev">apalis-dev</a>).</li>
+                            <li><strong>Speaking:</strong> See <a href="/talks/">talks</a>.</li>
+                        </ul>
                     </div>
-                </li>
-                <li class="now-item">
-                    <span class="now-label">Building</span>
-                    <div>
-                        <p>Nyx, a Go security triage tool (<a href="https://github.com/DarynOngera/nyx">github.com/DarynOngera/nyx</a>). Also chipping away at <a href="https://hex.pm/packages/servcore">servcore</a> and <a href="https://hex.pm/packages/fort_audit">fort_audit</a> in Elixir.</p>
-                    </div>
-                </li>
-                <li class="now-item">
-                    <span class="now-label">Contributing</span>
-                    <div>
-                        <p>Background-job backends for Apalis in Rust (<a href="https://github.com/apalis-dev">apalis-dev</a>).</p>
-                    </div>
-                </li>
-                <li class="now-item">
-                    <span class="now-label">Speaking</span>
-                    <div>
-                        <p>See <a href="../talks/">talks</a>.</p>
-                    </div>
-                </li>
-                <!--
-                Learning and Reading are not listed yet. Add them like this:
-                <li class="now-item">
-                    <span class="now-label">Learning</span>
-                    <div>
-                        <p>What you are learning now.</p>
-                    </div>
-                </li>
-                <li class="now-item">
-                    <span class="now-label">Reading</span>
-                    <div>
-                        <p>What you are reading now.</p>
-                    </div>
-                </li>
-                -->
-            </ul>
+                </article>
+            </div>
+            <noscript>
+                <p class="now-note">Updates are kept in <a href="../now.md">now.md</a>.</p>
+            </noscript>
 
             <p class="now-note">This is a now page. Inspired by <a href="https://nownownow.com">nownownow.com</a>.</p>
         </section>
