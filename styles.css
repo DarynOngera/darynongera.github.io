@@ -448,6 +448,23 @@ main {
     margin-bottom: 1rem;
 }
 
+.profile-wrap {
+    display: block;
+    max-width: none;
+    margin: 0 0 1.75rem;
+}
+
+.profile-wrap::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.profile-wrap .profile-image {
+    float: left;
+    margin: 0.15rem 1.5rem 0.85rem 0;
+}
+
 /* Skills */
 .skills-grid {
     display: grid;
@@ -1616,6 +1633,11 @@ footer {
         grid-template-columns: 1fr;
         gap: 1rem;
         max-width: none;
+    }
+
+    .profile-wrap .profile-image {
+        float: none;
+        margin: 0 auto 1rem;
     }
 
     .profile-image {
