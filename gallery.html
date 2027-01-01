@@ -29,7 +29,7 @@
 
         <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="styles.css?v=13">
+    <link rel="stylesheet" href="styles.css?v=14">
     <script src="assets/theme.js" defer></script>
 </head>
 <body>
@@ -134,12 +134,7 @@
                     <button class="carousel-nav prev" id="galleryPrevBtn" aria-label="Previous image">‹</button>
                     <button class="carousel-nav next" id="galleryNextBtn" aria-label="Next image">›</button>
                 </div>
-                <div class="carousel-indicators">
-                    <div class="carousel-indicator active" data-slide="0"></div>
-                    <div class="carousel-indicator" data-slide="1"></div>
-                    <div class="carousel-indicator" data-slide="2"></div>
-                    <div class="carousel-indicator" data-slide="3"></div>
-                </div>
+                <div class="carousel-indicators" id="galleryIndicators"></div>
             </div>
         </section>
 
@@ -206,11 +201,25 @@
             const carouselTrack = document.getElementById('galleryCarouselTrack');
             const prevBtn = document.getElementById('galleryPrevBtn');
             const nextBtn = document.getElementById('galleryNextBtn');
-            const indicators = document.querySelectorAll('.carousel-indicator');
+            const indicatorRoot = document.getElementById('galleryIndicators');
+            const slides = carouselTrack ? carouselTrack.querySelectorAll('.carousel-slide') : [];
+
+            if (indicatorRoot) {
+                slides.forEach((_, index) => {
+                    const indicator = document.createElement('button');
+                    indicator.type = 'button';
+                    indicator.className = 'carousel-indicator' + (index === 0 ? ' active' : '');
+                    indicator.dataset.slide = String(index);
+                    indicator.setAttribute('aria-label', 'Show image ' + (index + 1));
+                    indicatorRoot.appendChild(indicator);
+                });
+            }
+
+            const indicators = indicatorRoot ? indicatorRoot.querySelectorAll('.carousel-indicator') : [];
             
             if (carouselTrack && prevBtn && nextBtn) {
                 let currentSlide = 0;
-                const totalSlides = 4;
+                const totalSlides = slides.length;
                 
                 function updateCarousel() {
                     const translateX = -currentSlide * 100;
