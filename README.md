@@ -36,4 +36,4 @@ The repository label `now-entry` must exist before the form can apply it. Create
 
 ## Analytics
 
-GoatCounter is wired but disabled. To turn it on, create a GoatCounter account, then uncomment the snippet at the bottom of each page and replace `YOURCODE` with your GoatCounter site code.
+GoatCounter is enabled on the public pages with the site code `xngxrxx`. The hidden talks page is left without analytics.
