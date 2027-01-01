@@ -9,7 +9,7 @@
     <meta property="og:title" content="Understanding Microservices Architecture - Daryn Ongera" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ongeradaryn.blog/posts/microservices-architecture.html" />
-    <meta property="og:image" content="https://ongeradaryn.blog/images/og.png" />
+    <meta property="og:image" content="https://ongeradaryn.blog/images/og-2027.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:description" content="Microservices architecture has revolutionized how we build and deploy applications at scale. By breaking down monolithic applications into smaller, independent services, organizations can achieve better scalability, maintainability, and team autonomy." />
@@ -19,7 +19,7 @@
     <meta name="twitter:creator" content="@xngxrxx">
     <meta name="twitter:title" content="Understanding Microservices Architecture - Daryn Ongera">
     <meta name="twitter:description" content="Microservices architecture has revolutionized how we build and deploy applications at scale. By breaking down monolithic applications into smaller, independent services, organizations can achieve better scalability, maintainability, and team autonomy.">
-    <meta name="twitter:image" content="https://ongeradaryn.blog/images/og.png">
+    <meta name="twitter:image" content="https://ongeradaryn.blog/images/og-2027.png">
     <link rel="icon" type="image/png" href="../images/icon.jpeg">
     <script>
     (function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
@@ -233,7 +233,7 @@ Microservices architecture is not a silver bullet, but when implemented correctl
                 <a href="../gallery.html" class="easter-egg">Gallery</a>
             </div>
             <div class="footer-info">
-                <p>&copy; 2026 Daryn Ongera. All rights reserved.</p>
+                <p>&copy; <span class="copyright-year">2027</span> Daryn Ongera. All rights reserved.</p>
             </div>
         </div>
     </footer>
@@ -273,5 +273,6 @@ Microservices architecture is not a silver bullet, but when implemented correctl
     replace YOURCODE, and uncomment the script.
     <script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     -->
+    <script>document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
 </body>
 </html>

@@ -9,7 +9,7 @@
     <meta property="og:title" content="Load Balancing Strategies - Daryn Ongera" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ongeradaryn.blog/posts/load-balancing-strategies.html" />
-    <meta property="og:image" content="https://ongeradaryn.blog/images/og.png" />
+    <meta property="og:image" content="https://ongeradaryn.blog/images/og-2027.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:description" content="Load balancing is crucial for distributing incoming requests across multiple servers to ensure optimal resource utilization, minimize response time, and avoid overload on any single server. Let's explore different load balancing algorithms and their trade-offs." />
@@ -19,7 +19,7 @@
     <meta name="twitter:creator" content="@xngxrxx">
     <meta name="twitter:title" content="Load Balancing Strategies - Daryn Ongera">
     <meta name="twitter:description" content="Load balancing is crucial for distributing incoming requests across multiple servers to ensure optimal resource utilization, minimize response time, and avoid overload on any single server. Let's explore different load balancing algorithms and their trade-offs.">
-    <meta name="twitter:image" content="https://ongeradaryn.blog/images/og.png">
+    <meta name="twitter:image" content="https://ongeradaryn.blog/images/og-2027.png">
     <link rel="icon" type="image/png" href="../images/icon.jpeg">
     <script>
     (function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
@@ -192,7 +192,7 @@ Choosing the right load balancing strategy depends on your specific requirements
                 <a href="../gallery.html" class="easter-egg">Gallery</a>
             </div>
             <div class="footer-info">
-                <p>&copy; 2026 Daryn Ongera. All rights reserved.</p>
+                <p>&copy; <span class="copyright-year">2027</span> Daryn Ongera. All rights reserved.</p>
             </div>
         </div>
     </footer>
@@ -232,5 +232,6 @@ Choosing the right load balancing strategy depends on your specific requirements
     replace YOURCODE, and uncomment the script.
     <script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     -->
+    <script>document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
 </body>
 </html>
