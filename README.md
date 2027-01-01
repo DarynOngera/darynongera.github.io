@@ -4,18 +4,18 @@ This is my personal blog/portfolio.
 
 ## Pages
 
-- [Home](https://ongeradaryn.blog/index.html)
-- [Projects](https://ongeradaryn.blog/projects.html)
-- [Blog](https://ongeradaryn.blog/blog.html)
-- [About](https://ongeradaryn.blog/#about)
-- [Contact](https://ongeradaryn.blog/contact.html)
+- [Home](https://darynongera.github.io/index.html)
+- [Projects](https://darynongera.github.io/projects.html)
+- [Blog](https://darynongera.github.io/blog.html)
+- [About](https://darynongera.github.io/#about)
+- [Contact](https://darynongera.github.io/contact.html)
 
 ## SEO
 
 This project includes a `sitemap.xml` and `robots.txt` file to improve SEO.
 
-- [sitemap.xml](https://ongeradaryn.blog/sitemap.xml)
-- [robots.txt](https://ongeradaryn.blog/robots.txt)
+- [sitemap.xml](https://darynongera.github.io/sitemap.xml)
+- [robots.txt](https://darynongera.github.io/robots.txt)
 
 ## How to update /now
 
