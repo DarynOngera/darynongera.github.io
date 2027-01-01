@@ -4,22 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About - Daryn Ongera</title>
-    <meta name="description" content="Hi, I'm Daryn. I'm a Security Engineer. Most of my time goes to incident triage, malware analysis, and hardening products, and I still spend a lot of time on backend and systems work.">
+    <meta name="description" content="I'm a Security Engineer who also does backend and systems engineering. Most of my time goes to incident triage, malware analysis, CVE proof-of-concepts, code review, pen testing, and hardening products.">
     <link rel="canonical" href="https://ongeradaryn.blog/about.html">
     <meta property="og:title" content="About - Daryn Ongera" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ongeradaryn.blog/about.html" />
-    <meta property="og:image" content="https://ongeradaryn.blog/images/og.png" />
+    <meta property="og:image" content="https://ongeradaryn.blog/images/og-2027.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:description" content="Hi, I'm Daryn. I'm a Security Engineer. Most of my time goes to incident triage, malware analysis, and hardening products, and I still spend a lot of time on backend and systems work." />
+    <meta property="og:description" content="I'm a Security Engineer who also does backend and systems engineering. Most of my time goes to incident triage, malware analysis, CVE proof-of-concepts, code review, pen testing, and hardening products." />
     <meta property="og:site_name" content="Daryn Ongera" />
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@xngxrxx">
     <meta name="twitter:creator" content="@xngxrxx">
     <meta name="twitter:title" content="About - Daryn Ongera">
-    <meta name="twitter:description" content="Hi, I'm Daryn. I'm a Security Engineer. Most of my time goes to incident triage, malware analysis, and hardening products, and I still spend a lot of time on backend and systems work.">
-    <meta name="twitter:image" content="https://ongeradaryn.blog/images/og.png">
+    <meta name="twitter:description" content="I'm a Security Engineer who also does backend and systems engineering. Most of my time goes to incident triage, malware analysis, CVE proof-of-concepts, code review, pen testing, and hardening products.">
+    <meta name="twitter:image" content="https://ongeradaryn.blog/images/og-2027.png">
     <link rel="icon" type="image/png" href="images/icon.jpeg">
     <script>
     (function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
@@ -229,7 +229,7 @@
                 <a href="contact.html">Contact</a>
                 <a href="sitemap.xml">Sitemap</a>
             </div>
-            <p class="copyright">&copy; 2026 Daryn Ongera. All rights reserved.</p>
+            <p class="copyright">&copy; <span class="copyright-year">2027</span> Daryn Ongera. All rights reserved.</p>
         </div>
     </footer>
     <script>
@@ -323,5 +323,6 @@
     replace YOURCODE, and uncomment the script.
     <script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     -->
+    <script>document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
 </body>
 </html>
