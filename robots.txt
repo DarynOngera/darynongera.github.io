@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /talks/
 
-Sitemap: https://ongeradaryn.blog/sitemap.xml
+Sitemap: https://darynongera.github.io/sitemap.xml
