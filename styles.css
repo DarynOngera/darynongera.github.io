@@ -1118,6 +1118,14 @@ main {
     border-color: var(--primary-color);
 }
 
+.social-link.is-disabled,
+.social-link.is-disabled:hover,
+.social-link.is-disabled:focus {
+    cursor: default;
+    border-color: var(--border-color);
+    outline: none;
+}
+
 .social-link svg {
     width: 20px;
     height: 20px;
